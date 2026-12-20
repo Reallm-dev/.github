@@ -8,10 +8,8 @@
 
 ### Repositories
 
-| | |
-| --- | --- |
-| [**reallm-swift**](https://github.com/Reallm-dev/reallm-swift) | The Swift SDK. iOS 15, macOS 12, tvOS 15 and watchOS 8, through Swift Package Manager. MIT. |
-| [**reallm-plugin**](https://github.com/Reallm-dev/reallm-plugin) | Reallm for coding agents: Reallm's MCP server and four skills, for Claude Code, Codex, Cursor, Gemini CLI and OpenCode. |
+- **[reallm-swift](https://github.com/Reallm-dev/reallm-swift)**: the Swift SDK, for iOS 15, macOS 12, tvOS 15 and watchOS 8, through Swift Package Manager. MIT.
+- **[reallm-plugin](https://github.com/Reallm-dev/reallm-plugin)**: Reallm for coding agents. Reallm's MCP server and four skills, for Claude Code, Codex, Cursor, Gemini CLI and OpenCode.
 
 ### Start
 
